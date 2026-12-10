@@ -1,0 +1,17 @@
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code / Eclipse
+.vscode/
+.settings/
+.project
+.classpath
+
+# A program futás közben létrehozott fájljai
+*.mv.db
+*.trace.db
+*.log
